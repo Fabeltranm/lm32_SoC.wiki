@@ -1,0 +1,1 @@
+configuración lm32
