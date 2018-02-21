@@ -1,7 +1,8 @@
-
+# Instalación
 ##  Opción 1: 
 ### Compilar e instalar binutils
-1. La última versión se puede descargar desde [http://ftp.gnu.org/gnu/binutils](http://ftp.gnu.org/gnu/binutils) o, preferiblemente, desde la URL genérica [http://ftpmirror.gnu.org/binutil](http://ftpmirror.gnu.org/binutil)s.
+1. La última versión se puede descargar desde [http://ftp.gnu.org/gnu/binutils](http://ftp.gnu.org/gnu/binutils) o, preferiblemente, desde la URL genérica [http://ftpmirror.gnu.org/binutils](http://ftpmirror.gnu.org/binutils).
+
 2. Desde la terminal (^ Ctrl + ⎇ Alt + T) ejecute los siguientes comandos:
 
 ```
@@ -68,10 +69,10 @@ Al final del  fichero  agregar la siguiente linea
 Guardar cambios y reiniciar la terminar o ejecute el siguiente comando 
 
 ```
-$ exec bash
+   $ exec bash
 
 ```
-## Comprobar Funcionamiento
+# Comprobar Funcionamiento
 
 Para comprobar que este bien configurado el toolchain accedemos a la carpeta del procesador lm32, el cual se ha descargado de este del github [https://github.com/Fabeltranm/lm32_soc_HDL](https://github.com/Fabeltranm/lm32_soc_HDL)
 
