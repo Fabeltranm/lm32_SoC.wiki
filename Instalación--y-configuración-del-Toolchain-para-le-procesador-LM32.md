@@ -1,4 +1,4 @@
-# Configuración binutils
+
 ##  Opción 1: 
 ### Compilar e instalar binutils
 1. La última versión se puede descargar desde [http://ftp.gnu.org/gnu/binutils](http://ftp.gnu.org/gnu/binutils) o, preferiblemente, desde la URL genérica [http://ftpmirror.gnu.org/binutil](http://ftpmirror.gnu.org/binutil)s.
