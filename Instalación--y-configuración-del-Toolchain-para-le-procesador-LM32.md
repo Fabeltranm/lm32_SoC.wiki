@@ -54,14 +54,16 @@ Dicha carpeta contiene todos los archivos necesarios para la compilación de los
 el archivo __.bashrc__ , que se encuentra dentro de la carpeta principal del usuario, es decir __/home/usuario/.bashrc__ 
 
 ```
-$ cd ~
-$ nano .bashrc
+   $ cd ~
+   $ nano .bashrc
 
 ```
 Al final del  fichero  agregar la siguiente linea
 
 ```
-PATH=$PATH:/opt/rtems-4.11/bin
+   PATH=$PATH:/opt/rtems-4.11/bin
+
+```
 
 Guardar cambios y reiniciar la terminar o ejecute el siguiente comando 
 
