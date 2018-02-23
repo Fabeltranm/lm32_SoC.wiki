@@ -13,7 +13,7 @@
    $ make
    $ sudo make install
 ```
-### Compilar e instalar GCC  (version 4.5 or >=4.9).
+### Compilar e instalar GCC  (>=4.9).
 1. Descargar la última versión desde la URL [https://gcc.gnu.org/releases.html](https://gcc.gnu.org/releases.html)
 2. Desde la terminal (^ Ctrl + ⎇ Alt + T) ejecute los siguientes comandos:
 
