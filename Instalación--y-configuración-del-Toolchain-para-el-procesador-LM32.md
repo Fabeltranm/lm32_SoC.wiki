@@ -31,7 +31,7 @@
 
 ##  Opción 2: Descarga de los archivos pre-configurados 
 
-1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
+1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=0B2LNVdDZ7J2pfjJVdnV1U0VkYWlXMWw0amNkNWNHSGpHenRDdHVzaFFuUWYzNWNyRnNpZ2c).
 Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
 2. Copiar la carpeta al directorio "opt", para ello ejecute los siguiente comandos en la terminal: 
 
