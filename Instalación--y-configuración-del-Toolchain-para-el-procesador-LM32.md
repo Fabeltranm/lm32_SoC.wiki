@@ -31,7 +31,7 @@
 
 ##  Opción 2: Descarga de los archivos pre-configurados 
 
-1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=0B2LNVdDZ7J2pfjJVdnV1U0VkYWlXMWw0amNkNWNHSGpHenRDdHVzaFFuUWYzNWNyRnNpZ2c).
+1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
 Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
 2. Copiar la carpeta al directorio "opt", para ello ejecute los siguiente comandos en la terminal: 
 
@@ -74,7 +74,7 @@ Guardar cambios y reiniciar la terminar o ejecute el siguiente comando
 ```
 # Comprobar Funcionamiento
 
-Para comprobar que este bien configurado el toolchain accedemos a la carpeta del procesador lm32, el cual se ha descargado de este del github [https://github.com/Fabeltranm/lm32_soc_HDL](https://github.com/Fabeltranm/lm32_soc_HDL)
+Para comprobar que este bien configurado el toolchain accedemos a la carpeta del procesador lm32_soc, el cual se ha descargado del github [https://github.com/Fabeltranm/lm32_soc_HDL](https://github.com/Fabeltranm/lm32_soc_HDL)
 
 1.  Acceder a la carpeta __firware/hw-test__ y construir la imagen
 
