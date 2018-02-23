@@ -20,7 +20,7 @@
 ```
    $ tar -xvzf gcc-7.3.0.tar.gz 
    $ cd gcc-7.3.0
-   $ ./contrib/download_prerequisites   ;descarga dependencias 
+   $ ./contrib/download_prerequisites  
    $ rm -rf libstdc++-v3
    $ mkdir build && cd build
    $ ../configure --target=lm32-elf --enable-languages="c,c++" --disable-libgcc --disable-libssp
