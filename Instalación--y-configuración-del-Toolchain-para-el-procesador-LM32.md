@@ -7,13 +7,13 @@
 
 ```
    $ tar -xvzf binutils-2.30.tar.gz 
-   $ cd 	binutils-2.30
+   $ cd binutils-2.30
    $ mkdir build && cd build
    $ ../configure --target=lm32-elf
    $ make
    $ sudo make install
 ```
-### Compilar e instalar GCC  (>=4.9).
+### Compilar e instalar GCC.
 1. Descargar la última versión desde la URL [https://gcc.gnu.org/releases.html](https://gcc.gnu.org/releases.html)
 2. Desde la terminal (^ Ctrl + ⎇ Alt + T) ejecute los siguientes comandos:
 
