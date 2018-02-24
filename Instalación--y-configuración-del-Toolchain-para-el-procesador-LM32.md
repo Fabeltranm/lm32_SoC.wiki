@@ -42,8 +42,30 @@
    $ sudo make install
 
 ```
+### Configuración del PATH. 
 
-##  Opción 2: Descarga de los archivos pre-configurados 
+Es necesario modificar la variable de entono __PATH__. para ellos se debe modificar el archivo __.bashrc__ , que se encuentra dentro de la carpeta principal del <usuario>, para ello ejecute en una terminal:  
+
+```
+   $ cd ~
+   $ nano .bashrc
+
+```
+Al final del  fichero  agregar la siguiente linea
+
+```
+   PATH=$PATH:/opt/lm32/bin
+
+```
+
+Guardar cambios y reiniciar la terminar o ejecute el siguiente comando 
+
+```
+   $ exec bash
+
+```
+***
+##  Opción 2: Descarga de los archivos pre-configurados (solo para 64 bits y ubuntu 16.04)
 
 1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
 Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
@@ -65,7 +87,7 @@ Dicha carpeta contiene todos los archivos necesarios para la compilación de los
    $ sudo chmod 755 lm32-rtems4.11/bin/*
    $ sudo chmod 755 bin/*
 ```
-4. Configuración del PATH. En este punto,  se debe tener listo los archivos necesarios para compilar, sin embargo, es necesario  modificar la variable de entono __PATH__. para ellos se debe modificar 
+4. Configuración del PATH. En este punto, se debe tener listo los archivos necesarios para compilar, sin embargo, es necesario modificar la variable de entono __PATH__. para ellos se debe modificar 
 el archivo __.bashrc__ , que se encuentra dentro de la carpeta principal del usuario, es decir __/home/usuario/.bashrc__ 
 
 ```
@@ -86,6 +108,8 @@ Guardar cambios y reiniciar la terminar o ejecute el siguiente comando
    $ exec bash
 
 ```
+
+***
 # Comprobar Funcionamiento
 
 Para comprobar que este bien configurado el toolchain accedemos a la carpeta del procesador lm32_soc, el cual se ha descargado del github [https://github.com/Fabeltranm/lm32_soc_HDL](https://github.com/Fabeltranm/lm32_soc_HDL)
