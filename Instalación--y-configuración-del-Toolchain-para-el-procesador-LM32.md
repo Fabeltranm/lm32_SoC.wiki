@@ -44,7 +44,7 @@
 ```
 ### Configuración del PATH. 
 
-Es necesario modificar la variable de entono __PATH__. para ellos se debe modificar el archivo __.bashrc__ , que se encuentra dentro de la carpeta principal del <usuario>, para ello ejecute en una terminal:  
+Es necesario modificar la variable de entono __PATH__. para ellos se debe modificar el archivo __.bashrc__ , que se encuentra dentro de la carpeta principal del "usuario", para ello ejecute en una terminal:  
 
 ```
    $ cd ~
