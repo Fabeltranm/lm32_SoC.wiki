@@ -9,7 +9,7 @@
    $ tar -xvzf binutils-2.30.tar.gz 
    $ cd binutils-2.30
    $ mkdir build && cd build
-   $ ../configure --target=lm32-elf
+   $ ../configure --target=lm32-elf --prefix=/opt/lm32
    $ make
    $ sudo make install
 ```
@@ -23,7 +23,21 @@
    $ ./contrib/download_prerequisites  
    $ rm -rf libstdc++-v3
    $ mkdir build && cd build
-   $ ../configure --target=lm32-elf --enable-languages="c,c++" --disable-libgcc --disable-libssp
+   $ ../configure --target=lm32-elf --prefix=/opt/lm32 --enable-languages="c,c++" --disable-libgcc --disable-libssp
+   $ make
+   $ sudo make install
+
+```
+### Compilar e instalar GDB.
+1. Descargar la última versión de GDB desde la URL [https://www.gnu.org/software/gdb/download/](https://www.gnu.org/software/gdb/download/)
+
+2. Desde la terminal (^ Ctrl + ⎇ Alt + T) ejecute los siguientes comandos:
+
+```
+   $ tar -xvzf gdb-8.1.tar.gz 
+   $ cd gdb-8.1
+   $ mkdir build && cd build
+   $ ../configure --target=lm32-elf --prefix=/opt/lm32
    $ make
    $ sudo make install
 
