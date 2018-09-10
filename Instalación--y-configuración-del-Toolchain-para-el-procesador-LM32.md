@@ -67,7 +67,7 @@ Guardar cambios y reiniciar la terminar o ejecute el siguiente comando
 ***
 ##  Opción 2: Descarga de los archivos pre-configurados (solo para 64 bit)
 
-### descarga de un repositorio externos
+### Descarga de un repositorio externos
 
 Para ello ejecute los siguientes comandos en la terminal
 
@@ -79,8 +79,8 @@ sudo mv lm32 /opt/lm32-toolchain
 echo 'export PATH=~/lm32-toolchain/bin/:$PATH' >> ~/.bashrc
 
 ```
+### Descarga del repositorio de digital2 (solo si la opción de descarga interna no funciona)
 
-### Descarga del repositorio de digital2
 1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
 Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
 2. Copiar la carpeta al directorio "opt", para ello ejecute los siguientes comandos en la terminal: 
