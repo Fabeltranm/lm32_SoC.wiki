@@ -65,13 +65,28 @@ Guardar cambios y reiniciar la terminar o ejecute el siguiente comando
 
 ```
 ***
-##  Opción 2: Descarga de los archivos pre-configurados (solo para 64 bits y ubuntu 16.04)
+##  Opción 2: Descarga de los archivos pre-configurados (solo para 64 bit)
 
-1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
-Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
-2. Copiar la carpeta al directorio "opt", para ello ejecute los siguiente comandos en la terminal: 
+### descarga de un repositorio externos
+
+Para ello ejecute los siguientes comandos en la terminal
 
 ```
+wget http://www.das-labor.org/files/madex/lm32_linux_i386.tar.bz2
+tar -xvjf lm32_linux_i386.tar.bz2
+sudo rm -rf /opt/lm32-toolchain/
+sudo mv lm32 /opt/lm32-toolchain
+echo 'export PATH=~/lm32-toolchain/bin/:$PATH' >> ~/.bashrc
+
+```
+
+### Descarga del repositorio de digital2
+1. Descargar todo el contenido de la carpeta rtems-4.11  del siguiente [link](https://drive.google.com/open?id=1Nl577Awo5DLenyvjjP4WjswqjpeL3Ev-).
+Dicha carpeta contiene todos los archivos necesarios para la compilación de los programas del lm32
+2. Copiar la carpeta al directorio "opt", para ello ejecute los siguientes comandos en la terminal: 
+
+```
+   $ sudo rm -rf /opt/rtems-4.11
    $ sudo mv rtems-4.11 /opt/rtems-4.11
    $ cd  /opt/rtems-4.11
 ```
@@ -108,6 +123,8 @@ Guardar cambios y reiniciar la terminar o ejecute el siguiente comando
    $ exec bash
 
 ```
+
+
 
 ##  Opción 3: Descarga Docker-Container para LM32 basado en migen  y litex
 # TODO
