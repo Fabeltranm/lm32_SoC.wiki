@@ -12,14 +12,22 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 # Estructura y diagrama de flujo
 
 # Configuiración
-* Comprobar la versión de python3 (=>3.5)
+
+### Comprobar la versión de python3 (=>3.5) 
 
 `python3 --version`
 
-* clonar el repositorio Litex 
+Recuerde que debe instalar los paquetes de sintetización: ISE o Vivado 
+
+### Clonar el repositorio Litex
 
 `git clone https://github.com/enjoy-digital/litex.git` 
- 
-## versión 
+
+### Instalar el IDE de su preferencia
+
+     * [Vim](https://www.vim.org/)
+     * [Atom](https://atom.io/)
+     * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
+     * [Sublime Text](http://www.sublimetext.com)
 
 
