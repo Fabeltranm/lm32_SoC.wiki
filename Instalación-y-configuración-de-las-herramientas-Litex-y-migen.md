@@ -31,10 +31,11 @@ git clone https://github.com/enjoy-digital/litex.git
 ### Instalar migen, liteX  y los core de LiteX
 Se debe acceder a la carpeta litex  y ejecutar el script  litex_setup.py, para clonar e instalar migen  y los core de Litex. Ejecute en la terminal lo siguientes comandos
 ```
-   cd litex
+   sudo mv litex /opt/litex
+   cd  /opt/litex
    sudo ./litex_setup.py init install
 ```
-./litex_setup.py init clona de forma recursiva los repositorios faltantes y el commando install, /usr/local/lib/python3.5/dist-packages/
+./litex_setup.py init clona de forma recursiva los repositorios faltantes y el comando install, instala las dependencias faltantes al directorio /usr/local/lib/python3.5/dist-packages/ al igual que  genera los link de migen y LiteX
 
 ### Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
