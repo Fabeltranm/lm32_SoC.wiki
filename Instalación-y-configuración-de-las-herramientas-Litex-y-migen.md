@@ -34,7 +34,7 @@ Se debe acceder a la carpeta litex  y ejecutar el script  litex_setup.py, para c
    cd litex
    sudo ./litex_setup.py init install
 ```
-./litex_setup.py init clona de forma recursiva los repositorios faltantes y el commando install, 
+./litex_setup.py init clona de forma recursiva los repositorios faltantes y el commando install, /usr/local/lib/python3.5/dist-packages/
 
 ### Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
