@@ -15,17 +15,26 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 ### Comprobar la versión de python3 (=>3.5) 
 
-`python3 --version`
-
+```
+python3 --version
+```
 Recuerde que debe instalar los paquetes de sintetización: ISE o Vivado 
 
 ### Clonar el repositorio LiteX
 Este repositorio contiene el script litex_setup.py que permite instalar y configurar migen, liteX y los nucleos desarrollados por liteX
 
-`git clone https://github.com/enjoy-digital/litex.git` 
+```
+git clone https://github.com/enjoy-digital/litex.git
+
+```
 
 ### Instalar migen, liteX  y los core de LiteX
-
+Se debe acceder a la carpeta litex  y ejecutar el script  litex_setup.py, para clonar e instalar migen  y los core de Litex. Ejecute en la terminal lo siguientes comandos
+```
+   cd litex
+   sudo ./litex_setup.py init install
+```
+./litex_setup.py init clona de forma recursiva los repositorios faltantes y el commando install, 
 
 ### Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
