@@ -19,15 +19,17 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 Recuerde que debe instalar los paquetes de sintetización: ISE o Vivado 
 
-### Clonar el repositorio Litex
+### Clonar el repositorio LiteX
 
 `git clone https://github.com/enjoy-digital/litex.git` 
 
-### Instalar el IDE de su preferencia
+### Instalar migen, liteX  y los core de LiteX
 
-     * [Vim](https://www.vim.org/)
-     * [Atom](https://atom.io/)
-     * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
-     * [Sublime Text](http://www.sublimetext.com)
+
+### Instalar el IDE de su preferencia
+* [Vim](https://www.vim.org/)
+* [Atom](https://atom.io/)
+* [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
+* [Sublime Text](http://www.sublimetext.com)
 
 
