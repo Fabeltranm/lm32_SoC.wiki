@@ -44,7 +44,7 @@ Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo
 
 
 
-> **NOTA: Si lo prefiere puede descargar el script litex_migen_install.py del siguiente [link](https://github.com/Fabeltranm/lm32_SoC/blob/master/litex_migen_install.py). Ejecutar en la terminal el siguiente comando:**
+> **NOTA: Si lo prefiere puede descargar el script [litex_migen_install.py](https://github.com/Fabeltranm/lm32_SoC/blob/master/litex_migen_install.py) del siguiente [link](https://github.com/Fabeltranm/lm32_SoC/blob/master/litex_migen_install.py). Ejecutar en la terminal el siguiente comando:**
 
      sudo python3 litex_migen_install.py
 
