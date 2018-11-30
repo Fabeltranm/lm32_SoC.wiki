@@ -29,18 +29,33 @@ git clone https://github.com/enjoy-digital/litex.git
 ```
 
 ### Instalar migen, liteX  y los core de LiteX
-Se recomienda mover la carpeta descargada al directorio /opt, (no es obligatorio). luego ingresar a la carpeta litex  y ejecutar el script  litex_setup.py. Ejecute en la terminal lo siguientes comandos
+Se recomienda mover la carpeta descargada al directorio /opt, (no es obligatorio). luego ingresar a la carpeta litex  y ejecutar el script  `litex_setup.py`. Ejecute en la terminal lo siguientes comandos
 ```
 sudo mv litex /opt/litex
 cd  /opt/litex
 sudo ./litex_setup.py init install
 ```
-el argumento `init` clona de forma recursiva los repositorios faltantes y el argumento `install`, instala las dependencias faltantes en el directorio `/usr/local/lib/python3.5/dist-packages/` al igual que  genera los respectivos enlaces de migen y LiteX
+El argumento `init` clona de forma recursiva los repositorios faltantes y el argumento `install`, instala las dependencias faltante, y genera los respectivos enlaces de migen y LiteX en el directorio `/usr/local/lib/python3.5/dist-packages/`
+
+Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo `litex_setup.py` y comentar o borrar el repositorio que no desea descargar.
+
+
+***
+
+
+
+> **NOTA: Si lo prefiere puede descargar el script litex_migen_install.py del siguiente link. Ejecutar en la terminal el siguiente comando:**
+
+     sudo python3 litex_migen_install.py
+
+> **Este script automatiza el proceso descrito en los pasos anteriores, e instala en /opt/LiteX los paquetes de migen, litex  y los core eth, usb, dram, pcie, sdcard, video, scope, iclink**
+
+***
+
 
 ### Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
 * [Atom](https://atom.io/)
 * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
 * [Sublime Text](http://www.sublimetext.com)
-
 
