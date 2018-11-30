@@ -23,7 +23,7 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 ***
 
-## Configuración Manual
+## Configuración Manual (si no hizo el paso anterior)
 
 ### Comprobar la versión de python3 (=>3.5) 
 
