@@ -12,6 +12,7 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 # Estructura y diagrama de flujo
 
 # Configuración
+## Configuración Automática
 ***
 
 > **NOTA: Si lo prefiere puede descargar el script [litex_migen_install.py](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/litex_migen_install.py) del siguiente [link](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/litex_migen_install.py). Ejecutar en la terminal el siguiente comando:**
@@ -21,6 +22,8 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 > **Este script automatiza el proceso descrito en los siguientes pasos, e instala en /opt/LiteX los paquetes de migen, litex  y los core eth, usb, dram, pcie, sdcard, video, scope, iclink.** 
 
 ***
+
+## Configuración Manual
 
 ### Comprobar la versión de python3 (=>3.5) 
 
