@@ -59,8 +59,8 @@ Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo
 * [Sublime Text](http://www.sublimetext.com)
 
 ### Instalar driver programación de ka FPGA
-Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Por l oque se debe seguir las instrucciones de instalación de cada proveedor:
+Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
 
-* [Digilent Adept](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads). para linux instalar Runtime y Utilities
+* [Digilent Adept](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads). En linux instalar Runtime y Utilities
 * [xc3sprog](http://xc3sprog.sourceforge.net/)
 
