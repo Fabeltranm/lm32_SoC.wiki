@@ -11,8 +11,8 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 # Estructura y diagrama de flujo
 
-# Configuración
-## Configuración Automática
+# Configuración entorno de Diseño y programación FPGA
+## Configuración Automática de Litex
 ***
 
 > **NOTA: Si lo prefiere puede descargar el script [litex_migen_install.py](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py) del siguiente [link](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py). Ejecutar en la terminal el siguiente comando:**
@@ -23,7 +23,7 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 ***
 
-## Configuración Manual (si no hizo el paso anterior)
+## Configuración Manual de LiteX(si no hizo el paso anterior)
 
 ### Comprobar la versión de python3 (=>3.5) 
 
@@ -52,13 +52,13 @@ El argumento `init` clona de forma recursiva los repositorios faltantes y el arg
 Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo `litex_setup.py` y comentar o borrar el repositorio que no desea descargar.
 
 
-### Instalar el IDE de su preferencia
+## Instalar el IDE de su preferencia
 * [Vim](https://www.vim.org/)
 * [Atom](https://atom.io/)
 * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
 * [Sublime Text](http://www.sublimetext.com)
 
-### Instalar driver programación de ka FPGA
+## Instalar driver programación de ka FPGA
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
 
 * [Digilent Adept](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads). En linux instalar Runtime y Utilities
