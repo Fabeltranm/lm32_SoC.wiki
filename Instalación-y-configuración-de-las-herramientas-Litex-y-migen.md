@@ -11,7 +11,7 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 # Estructura y diagrama de flujo
 
-# Configuración entorno de Diseño y programación FPGA
+# Configuración Framework para FPGA
 ## Configuración Automática de Litex
 ***
 
@@ -58,7 +58,7 @@ Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo
 * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
 * [Sublime Text](http://www.sublimetext.com)
 
-## Instalar driver programación de ka FPGA
+## Instalar driver programación para FPGA
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
 
 * [Digilent Adept](https://reference.digilentinc.com/reference/software/adept/start?redirect=1#software_downloads). En linux instalar Runtime y Utilities
