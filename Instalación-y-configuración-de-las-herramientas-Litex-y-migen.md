@@ -15,9 +15,9 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 ## 1a. Configuración Automática de Litex
 ***
 
-> **NOTA: Si lo prefiere puede descargar el script [litex_migen_install.py](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py) del siguiente [link](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py). 
+> **NOTA:** Si lo prefiere puede descargar el script [litex_migen_install.py](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py) del siguiente [link](https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py). 
 
-Luego de descargar el script. Ejecutar en la terminal el siguiente comando (verifique que en el directorio de trabajo de la terminal  se encuentra el script que acaba de descargar):**
+Luego de descargar el script. Ejecutar en la terminal el siguiente comando (verifique que en el directorio de trabajo de la terminal  se encuentra el script que acaba de descargar):
 
      sudo python3 litex_migen_install.py
 
