@@ -24,7 +24,7 @@ Para descargar el script, puede ejecutar en una terminal el siguiente comando:
     wget https://raw.githubusercontent.com/Fabeltranm/lm32_SoC/master/SoC_litex/litex_migen_install.py
 
 
-Luego de descargar el script. Ejecutar en la terminal el siguiente comando (verifique que en el directorio de trabajo de la terminal  se encuentra el script que acaba de descargar):
+Luego de descargar el script. Ejecutar en la terminal el siguiente comando (verifique que en el directorio de trabajo de la terminal, se encuentra el script que acaba de descargar):
 
      sudo python3 litex_migen_install.py
 
