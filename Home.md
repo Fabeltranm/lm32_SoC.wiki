@@ -12,3 +12,6 @@
 
 ## REFERENCIAS BIBLIOGRÁFICAS
  
+TODO: falta colocar la info
+
+book 1:[FPGAs For Dummies eBook](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/misc/FPGAs_For_Dummies_eBook.pdf)
