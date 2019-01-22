@@ -7,3 +7,8 @@
 ## HERRAMIENTAS DE HDL
 
 * [Instalación y configuración de las herramientas Litex y migen](https://github.com/Fabeltranm/lm32_soc_HDL/wiki/Instalaci%C3%B3n-y-configuraci%C3%B3n-de-las-herramientas-Litex-y-migen)
+
+## DOCUMENTACIÓN
+
+## REFERENCIAS BIBLIOGRÁFICAS
+ 
