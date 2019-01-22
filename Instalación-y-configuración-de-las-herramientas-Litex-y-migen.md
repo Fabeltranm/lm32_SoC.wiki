@@ -28,7 +28,7 @@ Luego de descargar el script. Ejecutar en la terminal el siguiente comando (veri
 
      sudo python3 litex_migen_install.py
 
-> **Este script automatiza el proceso descrito en los siguientes pasos, e instala en /opt/LiteX los paquetes de migen, litex  y los core eth, usb, dram, pcie, sdcard, video, scope, iclink. Po lo tanto si realizo este proceso 
+> **Este script automatiza el proceso descrito en los siguientes pasos, e instala en /opt/LiteX los paquetes de migen, litex  y los core eth, usb, dram, pcie, sdcard, video, scope, iclink. Por lo tanto, si realizo este proceso 
  salte al paso 2** 
 
 ***
@@ -67,6 +67,9 @@ Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo
 * [Atom](https://atom.io/)
 * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
 * [Sublime Text](http://www.sublimetext.com)
+
+Esta guía, se basa en el editor Atom:
+
 
 ## 3. Instalar driver programación para FPGA
 Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe instalar y configurar las  herramienta de inicialización, porgramación y borrado de FPGA (Ej. Digilent Adept , xc3sprog). Seguir las instrucciones de instalación de cada proveedor:
