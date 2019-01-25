@@ -68,7 +68,9 @@ Si no desea descargar todos los core de LiteX, es aconsejable  editar el archivo
 * [Eclipse](https://www.eclipse.org) + [PyDev](https://www.pydev.org/)
 * [Sublime Text](http://www.sublimetext.com)
 
-Esta guía, se basa en el editor Atom:
+Esta guía, se basa en el editor Atom, y por lo tanto se recomienda instalar los siguientes paquetes en este IDE:
+
+`apm install language-verilog`
 
 
 ## 3. Instalar driver programación para FPGA
