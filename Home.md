@@ -10,6 +10,16 @@
 
 ## DOCUMENTACIÓN
 
+### LatticeMico32 
+*  [Manual de Referencia](https://github.com/Fabeltranm/lm32_SoC/raw/master/Doc/LatticeMico32ProcessorReferenceManual35pdf.pdf)
+
+
+### SoC Interconnection: WISHBONE
+
+* [WISHBONE System-on-Chip (SoC)Interconnection Architecturefor Portable IP Cores](https://github.com/Fabeltranm/lm32_SoC/raw/master/Doc/wbspec_b4.pdf)
+
+
+
 ## REFERENCIAS BIBLIOGRÁFICAS
  
 TODO: falta colocar la info
