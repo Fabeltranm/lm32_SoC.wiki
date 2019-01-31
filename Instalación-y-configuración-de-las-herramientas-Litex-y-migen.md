@@ -13,11 +13,21 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 
 TODO 
 # Pre-instalación
+## Verificar la versión de python
 se debe  verificar que se cuenta con la versión de python3.5 o superior, para ellos ejecutar en la Terminal el siguiente comando:
 
      python3 --version
 
+Comprobar que en la salida de la consola indique la versión de python. si la versión es inferior a la 3.5 , se debe desinstalar con `sudo apt remove python3`  e instalar la version correspondiente `sudo apt install python3.X`, remplace la X por 5,6 o 7 
 
+## Instalar dependencias 
+
+Instalar setuptools
+
+    sudo apt install python3-setuptools
+
+
+  
 # Configuración Framework para FPGA
 ## 1a. Configuración Automática de Litex
 ***
