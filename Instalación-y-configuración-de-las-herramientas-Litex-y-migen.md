@@ -12,6 +12,10 @@ Por lo tanto, se puede decir que LiteX es el Frond-end, que a partir de la descr
 # Estructura y diagrama de flujo
 
 TODO 
+# Pre-instalación
+se debe  verificar que se cuenta con la versión de python3.5 o superior, para ellos ejecutar en la Terminal el siguiente comando:
+     python3 --version
+
 
 # Configuración Framework para FPGA
 ## 1a. Configuración Automática de Litex
