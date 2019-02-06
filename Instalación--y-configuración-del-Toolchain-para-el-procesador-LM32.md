@@ -76,7 +76,7 @@ wget http://www.das-labor.org/files/madex/lm32_linux_i386.tar.bz2
 tar -xvjf lm32_linux_i386.tar.bz2
 sudo rm -rf /opt/lm32-toolchain/
 sudo mv lm32 /opt/lm32-toolchain
-echo 'export PATH=~/lm32-toolchain/bin/:$PATH' >> ~/.bashrc
+echo 'export PATH=/opt/lm32-toolchain/bin/:$PATH' >> ~/.bashrc
 
 ```
 ### Descarga del repositorio de digital2 (solo si la opción de descarga interna no funciona)
