@@ -96,6 +96,6 @@ Dependiendo de la tecnología FPGA y/o la tarjeta de desarrollo a usar, se debe 
 ´openOCD´, ademas de programar el firmware y ser una herramienta para el Debug en el chip, es útil para descargar el bitstream a la FPGA o a la Flash.
 Se recomienda tener la última versión actualizada  de openOCD, para ello descargar el código fuente del link: [https://sourceforge.net/p/openocd/code/ci/master/tree/](https://sourceforge.net/p/openocd/code/ci/master/tree/).  para cargar el bitstream, a la FPGA debe ejecutar el siguiente comando  
 '''
-# openocd -f quacho_basic_at.cfg -c "init;xc6s_print_dna xc6s.tap;shutdown"
+ openocd -f quacho_basic_at.cfg -c "init;xc6s_print_dna xc6s.tap;shutdown"
 
 '''
