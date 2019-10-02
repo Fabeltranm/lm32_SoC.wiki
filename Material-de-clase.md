@@ -1,4 +1,4 @@
-### Electrónica Digital 1 
+### Electrónica Digital II
 
 #### week 1:
 [Presentación ](https://github.com/Fabeltranm/lm32_SoC/blob/master/docs/clase/W1_TS.pdf)
